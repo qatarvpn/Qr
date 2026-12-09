@@ -7,17 +7,27 @@
   {
     "name": "Germany 1",
     "countryCode": "DE",
-    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?sni=mother-earth.fyi"
+    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337/?sni=mother-earth.fyi&insecure=1"
   },
   {
     "name": "Germany 2",
     "countryCode": "DE",
-    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337/?sni=127.0.0.1&insecure=1"
+    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337/?sni=mother-earth.fyi"
   },
   {
     "name": "Germany 3",
     "countryCode": "DE",
-    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337/?sni=127.0.0.1&insecure=1"
+    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337/?sni=128.254.186.82&insecure=1"
+  },
+  {
+    "name": "Germany 4",
+    "countryCode": "DE",
+    "config": "hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337/?sni=mother-earth.fyi"
+  },
+  {
+    "name": "Germany 5",
+    "countryCode": "DE",
+    "config": "hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@201.58.184.209:443/?sni=de.alderfield.apruxdomain.xyz"
   },
   {
     "name": "France 1",
@@ -25,9 +35,9 @@
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443/?sni=13.36.234.11&insecure=1"
   },
   {
-    "name": "France 2",
-    "countryCode": "FR",
-    "config": "hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111/?sni=%E2%80%A6&insecure=1"
+    "name": "United Kingdom 1",
+    "countryCode": "GB",
+    "config": "hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443/?sni=us.oneokser.com&insecure=1"
   },
   {
     "name": "Hong Kong 1",
@@ -57,32 +67,32 @@
   {
     "name": "Hong Kong 6",
     "countryCode": "HK",
-    "config": "hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160/?sni=31.57.248.176&insecure=1"
+    "config": "hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160/?sni=www.bing.com%2523%25e9%25a6%2583%25e5%259a%259f%25e9%25a6%2583%25e5%259a%25a2%257chk%257c%2540wxgqlfx%257c147&insecure=1"
   },
   {
     "name": "Japan 1",
     "countryCode": "JP",
-    "config": "hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443/?sni=tk-006.xiaoxiaobujidao.xyz"
+    "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46&insecure=1"
   },
   {
     "name": "Japan 2",
     "countryCode": "JP",
-    "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46&insecure=1"
+    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=8.211.175.236&insecure=1"
   },
   {
     "name": "Japan 3",
     "countryCode": "JP",
-    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=8.211.175.236&insecure=1"
+    "config": "hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443/?sni=8.209.247.109&insecure=1"
   },
   {
     "name": "South Korea 1",
     "countryCode": "KR",
-    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=off&insecure=1"
+    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189&insecure=1"
   },
   {
     "name": "South Korea 2",
     "countryCode": "KR",
-    "config": "hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160/?sni=152.67.200.82&insecure=1"
+    "config": "hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160/?sni=152-67-200-82.liao.kdns.fr&insecure=1"
   },
   {
     "name": "South Korea 3",
@@ -92,42 +102,42 @@
   {
     "name": "Netherlands 1",
     "countryCode": "NL",
-    "config": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848/?sni=171.22.183.158&insecure=1"
+    "config": "hysteria2://ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7@150.251.142.35:8443/?sni=speedtestmark.com"
   },
   {
     "name": "Netherlands 2",
     "countryCode": "NL",
-    "config": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848/?sni=171.22.183.158&insecure=1"
+    "config": "hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=promo.betust.net&insecure=1"
   },
   {
     "name": "Netherlands 3",
     "countryCode": "NL",
-    "config": "hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443/?sni=docs.blog-forme.ru"
+    "config": "hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/?sni=promo.betust.net&insecure=1"
   },
   {
     "name": "Netherlands 4",
     "countryCode": "NL",
-    "config": "hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@big2.cf-data-sync.ru:443/?sni=big2.cf-data-sync.ru"
+    "config": "hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?sni=google.com&insecure=1"
   },
   {
-    "name": "Netherlands 5",
-    "countryCode": "NL",
-    "config": "hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443/?sni=dc1.evilnet.lat"
+    "name": "Russia 1",
+    "countryCode": "RU",
+    "config": "hysteria2://41edb44c8e@103.88.243.142:11592/?sni=srv-17e124.21freedom.net"
   },
   {
-    "name": "Netherlands 6",
-    "countryCode": "NL",
-    "config": "hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=promo.betust.net&insecure=1"
-  },
-  {
-    "name": "Netherlands 7",
-    "countryCode": "NL",
-    "config": "hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/?sni=promo.betust.net"
+    "name": "Sweden 1",
+    "countryCode": "SE",
+    "config": "hysteria2://9ee33b58-056f-403a-bca7-4949d8fd0e36@177.3.209.250:443/?sni=buketmoi.online&insecure=1"
   },
   {
     "name": "Singapore 1",
     "countryCode": "SG",
     "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=138.2.73.238&insecure=1"
+  },
+  {
+    "name": "Singapore 2",
+    "countryCode": "SG",
+    "config": "hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443/?sni=vpn-sg-001.fastervpn.world&insecure=1"
   },
   {
     "name": "Taiwan 1",
@@ -147,31 +157,21 @@
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=179.254.94.184&insecure=1"
+    "config": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=off&insecure=1"
   },
   {
     "name": "United States 2",
     "countryCode": "US",
-    "config": "hysteria2://AIcYjw5Oc9Rrrr9SGDUBbBIC@38.76.150.108:36712/?sni=38.76.150.108%22&insecure=1"
+    "config": "hysteria2://AIcYjw5Oc9Rrrr9SGDUBbBIC@38.76.150.108:36712/?sni=38.76.150.108&insecure=1"
   },
   {
     "name": "United States 3",
     "countryCode": "US",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443/?sni=3.16.50.88&insecure=1"
+    "config": "hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=www.bing.com&insecure=1"
   },
   {
     "name": "United States 4",
     "countryCode": "US",
-    "config": "hysteria2://Hy2%4066.154.102.29%23Secure@66.154.102.29:8444/?sni=www.microsoft.com%2Cus&insecure=1"
-  },
-  {
-    "name": "United States 5",
-    "countryCode": "US",
     "config": "hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443/?sni=172.87.24.53&insecure=1"
-  },
-  {
-    "name": "United States 6",
-    "countryCode": "US",
-    "config": "hysteria2://gf1%3Agfhysteria2024@66.94.121.46:443/?sni=66.94.121.46&insecure=1"
   }
 ]
