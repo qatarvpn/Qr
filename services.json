@@ -7,7 +7,7 @@
   {
     "name": "Japan 1",
     "countryCode": "JP",
-    "config": "hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888/?sni=8.209.253.145&insecure=1"
+    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
   },
   {
     "name": "Japan 2",
@@ -17,12 +17,17 @@
   {
     "name": "Japan 3",
     "countryCode": "JP",
-    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=8.211.175.236&insecure=1"
+    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=8.211.175.236%2Cjp&insecure=1"
   },
   {
     "name": "South Korea 1",
     "countryCode": "KR",
-    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=off&insecure=1"
+    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189%252ckr&insecure=1"
+  },
+  {
+    "name": "Netherlands 1",
+    "countryCode": "NL",
+    "config": "hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/?sni=promo.betust.net&insecure=1"
   },
   {
     "name": "Singapore 1",
@@ -30,18 +35,23 @@
     "config": "hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=zaobasg.890718.xyz%252csg&insecure=1"
   },
   {
-    "name": "Singapore 2",
-    "countryCode": "SG",
-    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=138.2.73.238%2Csg&insecure=1"
-  },
-  {
     "name": "Taiwan 1",
     "countryCode": "TW",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?sni=https%2525253a%2525252f%2525252ft.me%2525252fwangcai2&insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?sni=https%252525253a&insecure=1"
+  },
+  {
+    "name": "Taiwan 2",
+    "countryCode": "TW",
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?sni=off&insecure=1"
   },
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443/?sni=47.89.232.46%252525252cus&insecure=1"
+    "config": "hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443/?sni=www.bing.com&insecure=1"
+  },
+  {
+    "name": "United States 2",
+    "countryCode": "US",
+    "config": "hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443/?sni=hysteria2.local%2Cus%2Cus&insecure=1"
   }
 ]
