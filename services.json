@@ -1,5 +1,10 @@
 [
   {
+    "name": "France 1",
+    "countryCode": "FR",
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443/?sni=13.36.234.11&insecure=1"
+  },
+  {
     "name": "Hong Kong 1",
     "countryCode": "HK",
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443/?sni=vpn-hk-004.fastervpn.world&insecure=1"
@@ -10,9 +15,14 @@
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1"
   },
   {
+    "name": "Hong Kong 3",
+    "countryCode": "HK",
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?sni=vpn-hk-004.fastervpn.world&insecure=1"
+  },
+  {
     "name": "Japan 1",
     "countryCode": "JP",
-    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
+    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=off&insecure=1"
   },
   {
     "name": "Japan 2",
@@ -27,22 +37,32 @@
   {
     "name": "Japan 4",
     "countryCode": "JP",
-    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=8.211.175.236%2Cjp&insecure=1"
+    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=bing.com%252cjp&insecure=1"
   },
   {
     "name": "South Korea 1",
     "countryCode": "KR",
-    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189%252ckr%252ckr&insecure=1"
+    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189%2Ckr%2Ckr%2Ckr&insecure=1"
+  },
+  {
+    "name": "South Korea 2",
+    "countryCode": "KR",
+    "config": "hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160/?sni=off&insecure=1"
   },
   {
     "name": "Singapore 1",
     "countryCode": "SG",
-    "config": "hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=zaobasg.890718.xyz"
+    "config": "hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=zaobasg.890718.xyz%252csg&insecure=1"
   },
   {
     "name": "Singapore 2",
     "countryCode": "SG",
-    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=www.bing.com%252csg&insecure=1"
+    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=138.2.73.238%2Csg&insecure=1"
+  },
+  {
+    "name": "Singapore 3",
+    "countryCode": "SG",
+    "config": "hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443/?sni=vpn-sg-001.fastervpn.world&insecure=1"
   },
   {
     "name": "Taiwan 1",
@@ -57,16 +77,36 @@
   {
     "name": "Taiwan 3",
     "countryCode": "TW",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?sni=t.me&insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?sni=127.0.0.1&insecure=1"
   },
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443/?sni=www.bing.com&insecure=1"
+    "config": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=179.254.94.184&insecure=1"
   },
   {
     "name": "United States 2",
     "countryCode": "US",
-    "config": "hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443/?sni=47.89.232.46%25252525252cus&insecure=1"
+    "config": "hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443/?sni=www.bing.com&insecure=1"
+  },
+  {
+    "name": "United States 3",
+    "countryCode": "US",
+    "config": "hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.204:443/?sni=hy-us-102-154.w-mebel.pro"
+  },
+  {
+    "name": "United States 4",
+    "countryCode": "US",
+    "config": "hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443/?sni=47.89.232.46&insecure=1"
+  },
+  {
+    "name": "United States 5",
+    "countryCode": "US",
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443/?sni=off%2Cus&insecure=1"
+  },
+  {
+    "name": "United States 6",
+    "countryCode": "US",
+    "config": "hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=198.247.124.187&insecure=1"
   }
 ]
