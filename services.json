@@ -2,51 +2,41 @@
   {
     "name": "Hong Kong 1",
     "countryCode": "HK",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443/?sni=vpn-hk-004.fastervpn.world&insecure=1"
-  },
-  {
-    "name": "Hong Kong 2",
-    "countryCode": "HK",
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1"
   },
   {
     "name": "Japan 1",
     "countryCode": "JP",
-    "config": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000/?sni=hy2.kipfel.dev"
+    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
   },
   {
     "name": "Japan 2",
     "countryCode": "JP",
-    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
+    "config": "hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888/?sni=8.209.253.145&insecure=1"
   },
   {
     "name": "Japan 3",
     "countryCode": "JP",
-    "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46%252cjp%252cjp&insecure=1"
+    "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46%25252cjp&insecure=1"
   },
   {
     "name": "Singapore 1",
     "countryCode": "SG",
-    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=www.bing.com%25252csg&insecure=1"
+    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=www.bing.com%252csg&insecure=1"
   },
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=179.254.94.184&insecure=1"
+    "config": "hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443/?sni=129.153.220.80&insecure=1"
   },
   {
     "name": "United States 2",
     "countryCode": "US",
-    "config": "hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443/?sni=16.216.65.131&insecure=1"
+    "config": "hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443/?sni=rs6.freeguard.org&insecure=1"
   },
   {
     "name": "United States 3",
     "countryCode": "US",
-    "config": "hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443/?sni=129.153.220.80&insecure=1"
-  },
-  {
-    "name": "United States 4",
-    "countryCode": "US",
-    "config": "hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443/?sni=rs6.freeguard.org&insecure=1"
+    "config": "hysteria2://hy-20261223062921-c0c0dfb3%3AKJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@hy2-us.tofreedom.ru:1935/?sni=hy2-us.tofreedom.ru"
   }
 ]
