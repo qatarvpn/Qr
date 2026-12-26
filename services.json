@@ -1,13 +1,18 @@
 [
   {
+    "name": "BG 1",
+    "countryCode": "BG",
+    "config": "hysteria2://8045f409-8bee-4719-9ca0-724d851628a3@187.54.4.240:443/?sni=bg-hy2.static-s3.org"
+  },
+  {
     "name": "Hong Kong 1",
     "countryCode": "HK",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443/?sni=vpn-hk-004.fastervpn.world&insecure=1"
   },
   {
     "name": "Hong Kong 2",
     "countryCode": "HK",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?sni=maps.google.com&insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1"
   },
   {
     "name": "Hong Kong 3",
@@ -15,48 +20,58 @@
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443/?insecure=1"
   },
   {
+    "name": "Hong Kong 4",
+    "countryCode": "HK",
+    "config": "hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160/?sni=www.bing.com%23%E9%A6%83%E5%9A%9F%E9%A6%83%E5%9A%A2%7Chk%7C%40wxgqlfx%7C147&insecure=1"
+  },
+  {
     "name": "Japan 1",
     "countryCode": "JP",
-    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
+    "config": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000/?sni=hy2.kipfel.dev"
   },
   {
     "name": "Japan 2",
     "countryCode": "JP",
-    "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46%252cjp%252cjp&insecure=1"
+    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=off&insecure=1"
   },
   {
     "name": "Japan 3",
     "countryCode": "JP",
-    "config": "hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?sni=8.211.175.236%2Cjp&insecure=1"
+    "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46%252cjp%252cjp&insecure=1"
   },
   {
     "name": "South Korea 1",
     "countryCode": "KR",
-    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189%2Ckr%2Ckr&insecure=1"
+    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189%252ckr&insecure=1"
   },
   {
     "name": "Singapore 1",
     "countryCode": "SG",
-    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=138.2.73.238%252csg&insecure=1"
+    "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=off&insecure=1"
   },
   {
     "name": "Taiwan 1",
     "countryCode": "TW",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?sni=103.115.109.49&insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1"
   },
   {
     "name": "Taiwan 2",
     "countryCode": "TW",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?sni=off&insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?sni=vpn-tw-002.fastervpn.world&insecure=1"
+  },
+  {
+    "name": "Taiwan 3",
+    "countryCode": "TW",
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?sni=127.0.0.1&insecure=1"
   },
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=179.254.94.184&insecure=1"
+    "config": "hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443/?sni=16.216.65.131&insecure=1"
   },
   {
     "name": "United States 2",
     "countryCode": "US",
-    "config": "hysteria2://dongtaiwang.com@198.247.124.187:23456/?sni=www.bing.com&insecure=1"
+    "config": "hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443/?sni=dal3.freeguard.org&insecure=1"
   }
 ]
