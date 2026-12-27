@@ -1,17 +1,22 @@
 [
   {
+    "name": "Switzerland 1",
+    "countryCode": "CH",
+    "config": "hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160/?sni=www.bing.com&insecure=1"
+  },
+  {
     "name": "Hong Kong 1",
     "countryCode": "HK",
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?sni=maps.google.com&insecure=1"
   },
   {
-    "name": "Hong Kong 2",
-    "countryCode": "HK",
-    "config": "hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160/?sni=www.bing.com&insecure=1"
+    "name": "Japan 1",
+    "countryCode": "JP",
+    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
   },
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443/?sni=ma2.freeguard.org&insecure=1"
+    "config": "hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443/?sni=maps.google.com&insecure=1"
   }
 ]
