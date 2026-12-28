@@ -1,22 +1,22 @@
 [
   {
-    "name": "Switzerland 1",
-    "countryCode": "CH",
-    "config": "hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160/?sni=www.bing.com&insecure=1"
+    "name": "Hong Kong 1",
+    "countryCode": "HK",
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443/?sni=maps.google.com&insecure=1"
   },
   {
-    "name": "Hong Kong 1",
+    "name": "Hong Kong 2",
     "countryCode": "HK",
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?sni=maps.google.com&insecure=1"
   },
   {
-    "name": "Japan 1",
-    "countryCode": "JP",
-    "config": "hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443/?sni=185.184.223.135&insecure=1"
+    "name": "Singapore 1",
+    "countryCode": "SG",
+    "config": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@43.160.210.232:33000/?sni=hy0.kipfel.dev&insecure=1"
   },
   {
     "name": "United States 1",
     "countryCode": "US",
-    "config": "hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443/?sni=maps.google.com&insecure=1"
+    "config": "hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443/?sni=maps.google.com&insecure=1"
   }
 ]
