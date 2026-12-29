@@ -45,11 +45,6 @@
     "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=138.2.73.238&insecure=1"
   },
   {
-    "name": "TH 1",
-    "countryCode": "TH",
-    "config": "hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@117.18.125.227:33000/?sni=maps.google.com&insecure=1"
-  },
-  {
     "name": "Taiwan 1",
     "countryCode": "TW",
     "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443/?sni=127.0.0.1&insecure=1"
