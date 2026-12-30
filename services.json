@@ -7,7 +7,7 @@
   {
     "name": "Hong Kong 2",
     "countryCode": "HK",
-    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?sni=https%252525253a%252525252f%252525252ft.me%252525252fwangcai2%25252525d1%2525252580%25252525d2%25252525b9%25252525d2%25252525af%25252525d1%2525252591%25252525d1%2525252580%25252525d2%25252525b9%25252525d2%25252525af%25252525d1%2525252596&insecure=1"
+    "config": "hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1"
   },
   {
     "name": "Hong Kong 3",
@@ -30,6 +30,16 @@
     "config": "hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?sni=129.225.181.46%2525252cjp&insecure=1"
   },
   {
+    "name": "South Korea 1",
+    "countryCode": "KR",
+    "config": "hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?sni=132.226.226.189%25252ckr&insecure=1"
+  },
+  {
+    "name": "Netherlands 1",
+    "countryCode": "NL",
+    "config": "hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/?sni=promo.betust.net&insecure=1"
+  },
+  {
     "name": "Singapore 1",
     "countryCode": "SG",
     "config": "hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?sni=138.2.73.238&insecure=1"
@@ -48,5 +58,10 @@
     "name": "United States 1",
     "countryCode": "US",
     "config": "hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?sni=179.254.94.184&insecure=1"
+  },
+  {
+    "name": "United States 2",
+    "countryCode": "US",
+    "config": "hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443/?sni=off&insecure=1"
   }
 ]
